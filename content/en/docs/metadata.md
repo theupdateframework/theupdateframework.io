@@ -17,11 +17,16 @@ The signed metadata files always include an expiration date. This ensures that
 outdated metadata will be detected and that clients can refuse to accept
 metadata older than that which they've already seen.
 
-Implementers of TUF may use any data format for metadata files. The examples
-here use a subset of the JSON object format. When calculating the digest of an
-object, we use the [Canonical JSON](http://wiki.laptop.org/go/Canonical_JSON)
-format. Implementation-level detail about the metadata can be found in the
-[spec](https://github.com/theupdateframework/specification/blob/master/tuf-spec.md).
+TUF does not require a specific metadata file format. The examples use JSON. The
+[metadata format section][format] of the TUF specification describes the
+Canonical JSON dialect used to calculate object digests. It links to an archived
+copy of the original description from One Laptop per Child.
+
+Canonicalization gives equivalent objects the same bytes before hashing or
+signing. For example, `{"b": 2, "a": 1}` and `{"a":1,"b":2}` both encode as
+`{"a":1,"b":2}`: object keys are sorted and insignificant whitespace is removed.
+
+[format]: /specification/latest/#metaformat
 
 There are four required top-level roles, each with their own metadata file.
 
