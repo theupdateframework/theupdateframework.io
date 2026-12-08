@@ -16,8 +16,10 @@ developer_note: |
 {{% param description %}}
 {.display-6}
 
+<!-- prettier-ignore -->
 <a class="btn btn-lg btn-primary me-3" href="docs/overview/">Learn More</a>
-<a class="btn btn-lg btn-secondary" href="docs/getting-started/">Get started</a>
+<a class="btn btn-lg btn-secondary me-3" href="docs/getting-started/">Get started</a>
+<a class="btn btn-lg btn-secondary" href="https://theupdateframework.github.io/tuf-explainer-website/">New to TUF? Start here</a>
 {.p-initial .my-5}
 
 {{% /blocks/cover%}}

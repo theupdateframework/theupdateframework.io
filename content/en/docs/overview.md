@@ -5,6 +5,10 @@ description: Find out what TUF is all about!
 aliases: [/overview]
 ---
 
+New to TUF? The
+[illustrated explainer](https://theupdateframework.github.io/tuf-explainer-website/)
+shows how it works in plain language, through a short storybook.
+
 ### Purpose, or Why Get TUF?
 
 There are thousands of different software update systems in common use today.
